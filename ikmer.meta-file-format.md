@@ -1,0 +1,10 @@
+- Assumption: num of kmers < 2^32
+- File format
+  - 8 bytes: n_kmer := number of kmers
+  - 8 bytes: n_ikmer := number of invariant kmers
+  - 8 bytes: n_tr := number of VNTR loci
+  - (n_tr * 4) bytes: each element v_i is the accumultive number of kmers up to the i-th locus
+  - (n_tr * 4) bytes: each element v_i is the accumultive number of ikmers up to the i-th locus
+  - (n_ikmer * 5) bytes: n_ikmer tuples of (invariant_kmer_index, invariant_kmer_count)
+    - invariant_kmer_index has 4 bytes
+    - invariant_kmer_count has 1 byte
