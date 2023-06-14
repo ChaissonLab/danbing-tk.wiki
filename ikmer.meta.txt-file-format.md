@@ -1,0 +1,6 @@
+- line 1: n_kmer := number of kmers
+- line 2: n_ikmer := number of invariant kmers
+- line 3: n_tr := number of VNTR loci
+- line 4: each element v_i is the accumultive number of kmers up to the i-th locus
+- line 5: each element v_i is the accumultive number of ikmers up to the i-th locus
+- line 6: n_ikmer tuples of (invariant_kmer_index, invariant_kmer_count)
